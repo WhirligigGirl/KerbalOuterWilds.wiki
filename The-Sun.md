@@ -41,6 +41,7 @@ In addition to the planets, the Sun is orbited by perhaps millions of small bodi
 And then there is the Interloper, a superlatively large short period comet on a _retrograde_ orbit, implying that it was captured from interstellar space.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a23b7c15-2f0d-4c34-bd75-791ec71f7b30" />
+
 *The orbits of the planets and the Interloper to scale.*
 
 It becomes increasingly difficult to detect celestial objects at greater distances, but accounting for this observational bias, the outer solar system (beyond Dark Bramble) seems to contain a larger number of more massive objects. This could imply that at a great enough distance, there may be an additional planet too far away to detect. Current surveys have failed to discover such a distant object, but it is at least possible it could exist.
