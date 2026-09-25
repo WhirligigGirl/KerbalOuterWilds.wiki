@@ -1,4 +1,6 @@
-_[Insert picture here once we take pictures of the planet from orbit]_
+<img width="525" height="525" alt="TimberHearthArtistsConception" src="https://github.com/user-attachments/assets/639c2ece-828e-4fd6-9039-0b8d824bb1fa" />
+
+*Artist's Conception of what Timber Hearth might look like from space. Includes some speculative features outside of the Village Basin.*
 
 Timber Hearth is a terrestrial planet made out of rock with a large, solid iron core. It is largely a smooth, rocky, barren desert, except for the Village Basin: an enormous deep crater formed by a giant impact from a small planetoid long long ago. Sea water pools in the basin, generating rain that keeps the ecosystem hydrated. That's also where fish can be found, which is convenient--fish are delicious! 
 
