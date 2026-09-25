@@ -13,6 +13,7 @@ Historically the components were Hourglass-A and Hourglass-B. Various different 
 | ----------- | ------- |
 | Adjectival Form | Hourglaswegian |
 | Apsides | Apocenter / Pericenter |
+| Abbreviation | HT |
 | Combined Mass | 0.763 Mₜₕ |
 | **HELIOCENTRIC ORBITAL ELEMENTS** | |
 | Reference Body | The Sun |
@@ -43,6 +44,7 @@ The Ember Twin is the larger of the Hourglass Twins. It is a bright red color, a
 | ----------- | ------- |
 | Adjectival Form | Emberian |
 | Apsides | Apember / Periember |
+| Abbreviation | ET |
 | **PHYSICAL PROPERTIES** | |
 | Radius | 4,800,000m (0.8 Rₜₕ) |
 | Surface Gravity | 0.6667 *g* |
@@ -67,6 +69,7 @@ The smaller but brighter of the Hourglass Twins. The drastic difference in refle
 | ----------- | ------- |
 | Adjectival Form | Ashen |
 | Apsides | Apoash / Periash |
+| Abbreviation | AT |
 | **PHYSICAL PROPERTIES** | |
 | Radius | 4,440,000m (0.74 Rₜₕ) |
 | Surface Gravity | 0.6 *g* |
