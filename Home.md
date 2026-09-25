@@ -15,6 +15,6 @@ Start with one of the pages for the planets! (Note from Hornfels: YES! I think i
     * **Hollow's Lantern**
 * **Giant's Deep**
 * **Dark Bramble**
-    * **The Interloper**
+* **The Interloper**
 
 (There are also some non-diagetic, out-of-universe, elements of this wiki, which can be found under the subheading "Kerbal Wilds spoilers," which spoil some of the science descriptions, atmospheric properties, and up-close surfaces, which you may wish to see for yourself instead.)
