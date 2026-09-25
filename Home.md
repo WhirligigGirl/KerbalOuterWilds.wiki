@@ -7,9 +7,9 @@ Start with one of the pages for the planets! (Note from Hornfels: YES! I think i
 [Under Construction]
 
 **[The Sun](https://github.com/WhirligigGirl/KerbalOuterWilds/wiki/The-Sun)**
-* **The Hourglass Twins** (HT)
-    * **Ember Twin** (ET)
-    * **Ash Twin** (AT)
+* [**The Hourglass Twins**](https://github.com/WhirligigGirl/KerbalOuterWilds/wiki/The-Hourglass-Twins) (HT)
+    * [**Ember Twin**](https://github.com/WhirligigGirl/KerbalOuterWilds/wiki/The-Hourglass-Twins#ember-twin) (ET)
+    * [**Ash Twin**](https://github.com/WhirligigGirl/KerbalOuterWilds/wiki/The-Hourglass-Twins#ash-twin) (AT)
 * **Timber Hearth** (TH)
     * **The Attlerock** (AR)
 * **Brittle Hollow** (BH)
