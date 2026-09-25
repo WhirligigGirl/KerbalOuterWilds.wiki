@@ -5,7 +5,7 @@ Welcome to the Outer Wilds Ventures Planetary Database. Here, you will find a we
 Start with one of the pages for the planets! (Note from Hornfels: YES! I think it's been sufficiently pointed out to the author that the Sun is not a planet!)
 
 [Under Construction]
-**The Sun**
+**[The Sun](https://github.com/WhirligigGirl/KerbalOuterWilds/wiki/The-Sun)**
 * **The Hourglass Twins**
     * **Ember Twin**
     * **Ash Twin**
