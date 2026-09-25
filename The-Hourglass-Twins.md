@@ -88,7 +88,15 @@ If The Hourglass Twins were part of a standalone worldbuilding project, my reima
 
 But all of this is mere daydreaming--KSP does not have nonspherical atmospheres and it certainly doesn't have the capability for sand transfer.
 
-As implemented, Ember Twin and Ash Twin represent former ocean worlds, now with great salt flats where their oceans used to be. The Ember Twin once had a vast equatorial sea, while the Ash Twin had a global ocean that eroded all of the terrain beneath it into a nearly uniformly flat shape.
+As implemented, Ember Twin and Ash Twin represent former ocean worlds, now with great salt flats where their oceans used to be. The Ember Twin once had a vast equatorial sea, while the Ash Twin had a global ocean that eroded all of the terrain beneath it into a nearly uniformly flat shape. The Ember Twin has a lot more water carved structures than its Outer Wilds counterpart, which I thought would better deliver on "mesa planet" than straightforwardly matching the terrain found on Ember Twin in Outer Wilds.
+
+Ember Twin's terrain was made with a combination of hand-painted water-carved features and procedural erosion done in Wilbur. A copy was then upscaled and reduced to four or five colors, and then used as an overlay map to produce steeply terraced terrain, resulting in a fairly authentic mesa look.
+
+Pre-spaceflight, the Hearthians believe the Ash Twin has clouds because of the dust storms that rage across the higher latitudes and, occasionally, the equator. The Ember Twin also has dust storms, but localized to the equator. This is my best attempt at representing the HT sand transfer from the original game.
+
+<img alt="screenshot186" src="https://github.com/user-attachments/assets/92122348-b20a-43c9-b8b0-8ea2b65a9f97" />
+
+*Screenshot of the Hourglass Twins*
 
 **Scale-Specific Values in Absolute Units**
 | Data Type | RSS Scale | Quarter Scale | KSP Scale | Toy Scale |
