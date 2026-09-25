@@ -18,7 +18,7 @@
 | **PHYSICAL PROPERTIES** | |
 | Radius | |
 | Surface Gravity | |
-| Density | |
+| Density | g/cm³ |
 | Mass | |
 | Rotation Period | (sidereal) |
 | Circular Velocity | (measured from just above atmosphere) |
