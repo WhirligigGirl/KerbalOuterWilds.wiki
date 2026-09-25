@@ -22,7 +22,7 @@ Some Hearthians say that Timber Hearth should just be the name of the Village Ba
 | Radius | 6,000,000m |
 | Surface Gravity | 1.0 *g* |
 | Density | 5.851 g/cm³ |
-| Mass | 5.3×10²⁴ |
+| Mass | 5.3×10²⁴ kg |
 | Solar Rotation Period | 86400s (24h) |
 | Circular Velocity | 7.6 km/s |
 | Escape Velocity | 10.8 km/s |
