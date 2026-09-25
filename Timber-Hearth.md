@@ -39,6 +39,10 @@ Some Hearthians say that Timber Hearth should just be the name of the Village Ba
 
 ## Kerbal Wilds Spoilers
 
+<img alt="screenshot17" src="https://github.com/user-attachments/assets/b33bdb52-ddf1-4346-83e5-61146c54c73f" />
+
+*Screenshot of Timber Hearth, without visual mods. Somehow I keep forgetting to take a nice screenshot of the planet with visual mods.*
+
 Timber Hearth was the impetus for making this mod. Essentially the idea was "hey I bet if Timber Hearth were realistic it would have a bunch of multi-ring impact basins, like we see on the Moon." Making Timber Hearth (and the Attlerock) was essentially just a matter of studying the Moon's multi-ring impact basins. Its craters are roughly placed in the same location they are in the original game.
 
 Because all the water has pooled in the basins, and the basins are surrounded by rings of mountains, almost the *entire planet* is in rain shadows. Consequently, contrary to the appearance of the planet in the original game (which is mostly grassland outside of the craters, with some isolated glades), the majority of Timber Hearth is desert. Of course, Hearthians don't intuitively see their world as mostly desert the same way we don't see Earth as mostly ocean, so I think the name is still justifiable.
