@@ -16,10 +16,6 @@ Some Hearthians say that Timber Hearth should just be the name of the Village Ba
 | Semimajor Axis | 1.0 au (146,003,034km) |
 | Orbital Period | 1 year (34018766.4 s) |
 | Eccentricity | 0.006 |
-| Inclination | 0° |
-| Long. of Asc. Node | 0° |
-| Argument of Periapsis | 0° |
-| Mean Anomaly at Epoch | 0° |
 | **PHYSICAL PROPERTIES** | |
 | Radius | 6,000,000m |
 | Surface Gravity | 1.0 *g* |
