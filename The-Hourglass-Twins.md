@@ -81,3 +81,50 @@ The smaller but brighter of the Hourglass Twins. The drastic difference in refle
 | Atmosphere | Unknown.\* |
 
 \* Possible global cloud cover indicates pressure comparable to or greater than Timber Hearth.
+
+## Kerbal Wilds Spoilers
+
+If The Hourglass Twins were part of a standalone worldbuilding project, my reimagination would have absolutely made them a contact binary, orbiting so close that minute tidal changes throughout their period cause the gravitational equipotential of the planets to merge and separate. This would result in the solid rocky mass of the planets keeping a more or less static egg shape, but the sand on each planet would flow and meet at the barycenter when the Sun was aligned and then fall back to either planet as the alignment ended. This wouldn't be an exact match for the behavior of the planets in the game, but it has the benefit of looking like an hourglass and actually having a sand transfer while still being tidally locked.
+
+But all of this is mere daydreaming--KSP does not have nonspherical atmospheres and it certainly doesn't have the capability for sand transfer.
+
+**Scale-Specific Values in Absolute Units**
+| Data Type | RSS Scale | Quarter Scale | KSP Scale | Toy Scale |
+| --------- | --------- | ------------- | --------- | --------- |
+| ET Radius (m) | 4,800,000 | 1,200,000 | 480,000 | 4,000 |
+| ET Mass (kg) | 2.26×10²⁴ | 1.413×10²³ | 2.26×10²² | 1.57×10²⁰ |
+| ET Density | 4.876 g/cm³ | 19.504 g/cm³ | 48.76 g/cm³ | 585.12 g/cm³ |
+| AT Radius (m) | 4,440,000 | 1,110,000 | 444,000 | 3,700 |
+| AT Mass (kg) | 1.78×10²⁴ | 1.114×10²³ | 1.78×10²² | 1.238×10²⁰ |
+| AT Density | 4.86 g/cm³ | 19.44 g/cm³ | 48.3 g/cm³ | 583.2 g/cm³ |
+| ET Atmosphere Height | 121,000m | 105,875m | 79,605m | 13310 |
+| AT Atmosphere Height | 81,000m | 70,875m | 53,290m | 8,910m |
+| Binary Semimajor Axis (m) | 12,000,000 | 3,000,000 | 1,200,000 | 100,000 |
+| Binary Orbital Period (s) | 15899.8376 | 7949.9188 | 5027.9701 | 1451.4500 |
+| Binary Orbital Period (hms) | 4h 25m | 2h 12m 30s | 1h 23m 48s | 0h 24m 11s |
+| Heliocentric Semimajor Axis (m) | 84,953,783,700 | 21,238,445,900 | 8,495,378,370 | 17,698,705 |
+| Heliocentric Semimajor Axis (au🜨) | 0.568
+| Heliocentric Orbital Period (s) | 15,099,057.22 | 7,549,528.6 | 4,774,741.13 | 172,293.63 | 
+| Heliocentric Orbital Period (ydh) | 174d 18h (0.478y) | 87d 9h | 55d 6h | 2d |
+
+**Atmospheric Properties (Ember Twin)**
+| Data Type | Value |
+| --------- | ----- |
+| Pressure (atm) | |
+| Height (RSS) | |
+| Temperature | |
+| Adiabatic Index | |
+| Molar Mass | |
+| **COMPOSITION** | |
+| Compound | xx% |
+
+**Atmospheric Properties (Ash Twin)**
+| Data Type | Value |
+| --------- | ----- |
+| Pressure (atm) | |
+| Height (RSS) | |
+| Temperature | |
+| Adiabatic Index | |
+| Molar Mass | |
+| **COMPOSITION** | |
+| Compound | xx% |
