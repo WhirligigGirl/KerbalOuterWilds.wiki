@@ -107,24 +107,16 @@ But all of this is mere daydreaming--KSP does not have nonspherical atmospheres 
 | Heliocentric Orbital Period (s) | 15,099,057.22 | 7,549,528.6 | 4,774,741.13 | 172,293.63 | 
 | Heliocentric Orbital Period (ydh) | 174d 18h (0.478y) | 87d 9h | 55d 6h | 2d |
 
-**Atmospheric Properties (Ember Twin)**
-| Data Type | Value |
-| --------- | ----- |
-| Pressure (atm) | |
-| Height (RSS) | |
-| Temperature | |
-| Adiabatic Index | |
-| Molar Mass | |
-| **COMPOSITION** | |
-| Compound | xx% |
-
-**Atmospheric Properties (Ash Twin)**
-| Data Type | Value |
-| --------- | ----- |
-| Pressure (atm) | |
-| Height (RSS) | |
-| Temperature | |
-| Adiabatic Index | |
-| Molar Mass | |
-| **COMPOSITION** | |
-| Compound | xx% |
+**Atmospheric Properties**
+| Data Type | Ember Twin | Ash Twin |
+| --------- | ---------- | -------- |
+| Pressure (atm) | 0.09 | 0.012 |
+| Height (RSS) | 121,000m | 81,000m |
+| Temperature | 90 °C | 2.85 °C |
+| Adiabatic Index | 1.28 | 1.31	|
+| Molar Mass | 42 g/mol | 42.62 g/mol |
+| **COMPOSITION** | | |
+| Carbon Dioxide | 70% | 90%  |
+| Oxygen         | 18% | 7%   |
+| Water Vapor    | 10% | 2.5% |
+| Sulfur Dioxide | 2%  | 0.5% |
