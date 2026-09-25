@@ -7,15 +7,15 @@ Start with one of the pages for the planets! (Note from Hornfels: YES! I think i
 [Under Construction]
 
 **[The Sun](https://github.com/WhirligigGirl/KerbalOuterWilds/wiki/The-Sun)**
-* **The Hourglass Twins**
-    * **Ember Twin**
-    * **Ash Twin**
-* **Timber Hearth**
-    * **The Attlerock**
-* **Brittle Hollow**
-    * **Hollow's Lantern**
-* **Giant's Deep**
-* **Dark Bramble**
-* **The Interloper**
+* **The Hourglass Twins** (HT)
+    * **Ember Twin** (ET)
+    * **Ash Twin** (AT)
+* **Timber Hearth** (TH)
+    * **The Attlerock** (AR)
+* **Brittle Hollow** (BH)
+    * **Hollow's Lantern** (HL)
+* **Giant's Deep** (GD)
+* **Dark Bramble** (DB)
+* **The Interloper** (IL)
 
 (There are also some non-diagetic, out-of-universe, elements of this wiki, which can be found under the subheading "Kerbal Wilds spoilers," which spoil some of the science descriptions, atmospheric properties, and up-close surfaces, which you may wish to see for yourself instead.)
