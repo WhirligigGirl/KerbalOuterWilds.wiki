@@ -1,5 +1,5 @@
 
-<img width="1080" height="1080" alt="Signalscope_2Attlerock" src="https://github.com/user-attachments/assets/50225a70-13d8-4559-84e6-785c478e3f6c" />
+<img alt="Signalscope_2Attlerock" src="https://github.com/user-attachments/assets/50225a70-13d8-4559-84e6-785c478e3f6c" />
 
 *Astrophoto of the Attlerock, taken by an amateur astronomer with a modest signalscope.*
 
