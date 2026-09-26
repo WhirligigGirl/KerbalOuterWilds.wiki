@@ -34,6 +34,12 @@ Historically the components were Hourglass-A and Hourglass-B. Various different 
 | Argument of Periapsis | 0° |
 | Mean Anomaly at Epoch | 92° |
 
+
+| **OBSERVATIONAL PROPERTIES** | Nearest | Average | Furthest |
+| ---------------------------- | ------- | ------- | -------- |
+| Apparent Magnitude           | -4.63 | -2.73 | -1.74 | 
+| Angular Diameter             | 21.6" | 12.6" | 8.0" |
+
 # Ember Twin
 
 The Ember Twin is the larger of the Hourglass Twins. It is a bright red color, as though it looked at the dull beige deserts of Timber Hearth's highlands and said "I can do better." It has two prominent albedo features: A pale equatorial belt, and a pale latitudinal arc at 90 degrees to the equator going from pole to pole.
@@ -81,6 +87,11 @@ The smaller but brighter of the Hourglass Twins. The drastic difference in refle
 | Atmosphere | Unknown.\* |
 
 \* Possible global cloud cover indicates pressure comparable to or greater than Timber Hearth.
+
+| **OBSERVATIONAL PROPERTIES** | Nearest | Average | Furthest |
+| ---------------------------- | ------- | ------- | -------- |
+| Apparent Magnitude           | -6.87 | -4.98 | -1.42 | 
+| Angular Diameter             | 21.6" | 12.6" | 8.0" |
 
 ## Kerbal Wilds Spoilers
 
