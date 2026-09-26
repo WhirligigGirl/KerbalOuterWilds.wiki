@@ -14,6 +14,7 @@ The Sun is getting larger, redder, and more luminous, and will eventually be so 
 | Apparent Diameter | 0.63° |
 | Apparent Magnitude | -26.6 |
 | **PHYSICAL PROPERTIES** | |
+| Temperature | 4959 K |
 | Radius | 143.6 Rₜₕ  |
 | Surface Gravity | 14.56 _g_ |
 | Density | 0.59 g/cm³ |
