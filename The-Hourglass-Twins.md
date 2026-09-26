@@ -20,7 +20,7 @@ Historically the components were Hourglass-A and Hourglass-B. Various different 
 | Semimajor Axis | 0.5818 au |
 | Orbital Period | 174.8 days (0.44 years) |
 | Eccentricity | 0.082 |
-| Inclination | 1.6°3 |
+| Inclination | 1.63° |
 | Long. of Asc. Node | 9° |
 | Argument of Periapsis | 30° |
 | Mean Anomaly at Epoch | 65° |
