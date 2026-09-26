@@ -40,7 +40,7 @@ Brittle Hollow is the slightly larger co-hatchling of Timber Hearth, and the nea
 | Apparent Magnitude           | -2.48   | 0.40    | 1.60     |
 | Angular Diameter             | 60.56"  | 14.96"  | 8.52"    | 
 
-*Further discussion here*
+
 
 ## Kerbal Wilds Spoilers
 
@@ -60,23 +60,27 @@ Optional: Higher resolution photo.
 **Scale-Specific Values in Absolute Units**
 | Data Type | RSS Scale | Quarter Scale | KSP Scale | Toy Scale |
 | --------- | --------- | ------------- | --------- | --------- |
-| Radius (m) | 
-| Mass (kg) |
-| Density | 
-| Semimajor Axis (m) | 
-| Orbital Period (s) |
-| Orbital Period (YDh) |
-| Rotation Period (s) |
-| Rotation Period (hms) |
-| Atmosphere Height | 
+| Radius (m) | 7,200,000 | 1,800,000 | 720,000 | 60,000 |
+| Mass (kg) | 6.36×10²⁴ | 3.973×10²³ | 6.36×10²² | 4.41×10²⁰ |
+| Density | 4.063 g/cm³ | 16.252 g/cm³ | 40.63 g/cm³ | 487.56 g/cm³ |
+| Semimajor Axis (m) | 198,637,085,000 | 49,659,271,300 | 19,863,708,500 | 413,827,260 |
+| Semimajor Axis (au) | 1.328 | 
+| Orbital Period (s) | 53,984,147 | 26,992,074 | 17,071,286 | 616,007 |
+| Orbital Period (YDh) | 1y 259d 20h | 312d 10h | 197d 14h | 7d 3h |
+| Rotation Period (s) | 51,289.7 | 25,644.9 | 16,219.2 | 4,682.1 |
+| Rotation Period (hms) | 14h 14m 50s | 7h 7m 25s | 4h 30m 19s | 1h 18m 2s |
+| Atmosphere Height | 112,000 | 98,000 | 70,835 | 12,320 |
 
 **Atmospheric Properties**
 | Data Type | Value |
 | --------- | ----- |
-| Pressure (atm) | |
-| Height (RSS) | |
-| Temperature | |
-| Adiabatic Index | |
-| Molar Mass | |
+| Pressure (atm) | 0.628 |
+| Height (RSS) | 112,000 |
+| Temperature | 252 |
+| Adiabatic Index | 1.39 |
+| Molar Mass | 29.43 g/mol |
 | **COMPOSITION** | |
-| Compound | xx% |
+| Nitrogen | 89% |
+| Carbon Dioxide | 8% |
+| Ammonia | 2.3% |
+| Neon | 0.7% |
