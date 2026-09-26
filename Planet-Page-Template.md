@@ -46,6 +46,7 @@ Optional: Higher resolution photo.
 | Mass (kg) |
 | Density | 
 | Semimajor Axis (m) | 
+| Semimajor Axis (au🜨) |
 | Orbital Period (s) |
 | Orbital Period (YDh) |
 | Rotation Period (s) |
