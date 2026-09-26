@@ -50,3 +50,8 @@ The following astrophotos were made from in-game screenshots, edited with realis
 
 *Interloper signalscope view. When viewed at full screen the magnification would be approximately 7x. This was drawn before the Interloper had any sort of tail.*
 
+<img  alt="HearthianPodConceptArt" src="https://github.com/user-attachments/assets/b9889a34-ce6f-4914-a08a-c0f2411d50de" />
+
+<img  alt="KWV_FrustumSideHull" src="https://github.com/user-attachments/assets/761a62fa-65df-4716-aad1-c00a0d82c9e3" />
+
+*Concept art for Kerbal Wilds Ventures, the companion part mod to Kerbal Wilds.*
