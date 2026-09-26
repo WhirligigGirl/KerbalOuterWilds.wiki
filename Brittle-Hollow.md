@@ -44,19 +44,6 @@ Brittle Hollow is the slightly larger co-hatchling of Timber Hearth, and the nea
 
 ## Kerbal Wilds Spoilers
 
-Brittle Hollow is the only planet in this mod primarily made of procedurally generated terrain. After the very detailed Ember Twin map, I thought I'd 'take it easy' for Brittle Hollow. That uh. Did not happen. BH uses layers of PQSMod_VertexVoronoi to generate its terrain, and that particular PQSMod\* is quite buggy. It turns out that the order of operations matters quite a lot for getting VertexVoronoi to behave. It can not be placed after other PQSMods, because on its own it does not update terrain normals, leading to weird rendering issues. But it also can't be placed too early, or else other mods will deform the 'zero altitude' kill sphere somehow. This took at least as long to troubleshoot as it would have to make a hand-made map, but a hand-made map would not have had the extremely high frequency detail made possible by VertexVoronoi (the nearly vertical cliff faces with sharp edges in particular would be impossible with a hand painted heightmap), so I kept at it until it worked.
-
-<img alt="screenshot168" src="https://github.com/user-attachments/assets/918753d6-d91a-471f-86f6-96b29e7d6b52" />
-
-Brittle Hollow's terrain is almost a fractal of increasingly smaller and smaller voronoi cells overlaid atop one another. This is relatively easy to land on, since it's close to level everywhere except the nearly vertical cliff faces between cells. as long as you're not coming down right over a cliff edge, you're unlikely to tip over.
-
-It would be interesting to imagine a rover capable of exploring this planet. If you design such a vehicle, please send screenshots! The rover would either have to land at a high spot and be capable of safely descending (and only ever go downhill), or it must be able to scale cliffs! Even the smallest level of voronoi cells are too steep to be traversed with a traditional rover.
-
-
-\*PQSMod: PQS stands for Procedural Quad Sphere--the terrain system KSP uses for rendering planets up close. A PQSMod is a modifier for that sphere, such as a heightmap, color map, or procedural noise.
-
-Optional: Higher resolution photo.
-
 **Scale-Specific Values in Absolute Units**
 | Data Type | RSS Scale | Quarter Scale | KSP Scale | Toy Scale |
 | --------- | --------- | ------------- | --------- | --------- |
@@ -70,6 +57,16 @@ Optional: Higher resolution photo.
 | Rotation Period (s) | 51,289.7 | 25,644.9 | 16,219.2 | 4,682.1 |
 | Rotation Period (hms) | 14h 14m 50s | 7h 7m 25s | 4h 30m 19s | 1h 18m 2s |
 | Atmosphere Height | 112,000 | 98,000 | 70,835 | 12,320 |
+
+Brittle Hollow is the only planet in this mod primarily made of procedurally generated terrain. After the very detailed Ember Twin map, I thought I'd 'take it easy' for Brittle Hollow. That uh. Did not happen. BH uses layers of PQSMod_VertexVoronoi to generate its terrain, and that particular PQSMod\* is quite buggy. It turns out that the order of operations matters quite a lot for getting VertexVoronoi to behave. It can not be placed after other PQSMods, because on its own it does not update terrain normals, leading to weird rendering issues. But it also can't be placed too early, or else other mods will deform the 'zero altitude' kill sphere somehow. This took at least as long to troubleshoot as it would have to make a hand-made map, but a hand-made map would not have had the extremely high frequency detail made possible by VertexVoronoi (the nearly vertical cliff faces with sharp edges in particular would be impossible with a hand painted heightmap), so I kept at it until it worked.
+
+\*PQSMod: PQS stands for Procedural Quad Sphere--the terrain system KSP uses for rendering planets up close. A PQSMod is a modifier for that sphere, such as a heightmap, color map, or procedural noise.
+
+<img alt="screenshot168" src="https://github.com/user-attachments/assets/918753d6-d91a-471f-86f6-96b29e7d6b52" />
+
+Brittle Hollow's terrain is almost a fractal of increasingly smaller and smaller voronoi cells overlaid atop one another. This is relatively easy to land on, since it's close to level everywhere except the nearly vertical cliff faces between cells. as long as you're not coming down right over a cliff edge, you're unlikely to tip over.
+
+It would be interesting to imagine a rover capable of exploring this planet. If you design such a vehicle, please send screenshots! The rover would either have to land at a high spot and be capable of safely descending (and only ever go downhill), or it must be able to scale cliffs! Even the smallest level of voronoi cells are too steep to be traversed with a traditional rover.
 
 **Atmospheric Properties**
 | Data Type | Value |
