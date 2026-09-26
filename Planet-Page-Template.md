@@ -7,6 +7,8 @@
 | Adjectival Form | Planetary |
 | Apsides | Apoapsis / Periapsis |
 | Abbreviation | Two Letters |
+| Apparent Size | |
+| Magnitude | |
 | **ORBITAL ELEMENTS** | |
 | Reference Body | |
 | Semimajor Axis | |
