@@ -11,6 +11,8 @@ The Sun is getting larger, redder, and more luminous, and will eventually be so 
 | ----------- | ------- |
 | Adjectival Form | Solar |
 | Apsides | Aphelion / Perihelion |
+| Apparent Diameter | 0.63° |
+| Apparent Magnitude | -26.6 |
 | **PHYSICAL PROPERTIES** | |
 | Radius | 143.6 Rₜₕ  |
 | Surface Gravity | 14.56 _g_ |
