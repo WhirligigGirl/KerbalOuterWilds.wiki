@@ -7,8 +7,6 @@
 | Adjectival Form | Planetary |
 | Apsides | Apoapsis / Periapsis |
 | Abbreviation | Two Letters |
-| Apparent Size | |
-| Magnitude | |
 | **ORBITAL ELEMENTS** | |
 | Reference Body | |
 | Semimajor Axis | |
@@ -27,6 +25,11 @@
 | Circular Velocity | (measured from just above atmosphere) |
 | Escape Velocity | (measured from just above atmosphere) |
 | Atmosphere | (vague description) |
+
+| **OBSERVATIONAL PROPERTIES** | Nearest | Average | Furthest |
+| ---------------------------- | ------- | ------- | -------- |
+| Apparent Magnitude           | | | |
+| Angular Diameter             | | | | 
 
 *Further discussion here*
 
