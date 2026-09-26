@@ -12,6 +12,8 @@ In contrast to most of the planets in the Outer Wilds, the Attlerock has no atmo
 | Adjectival Form | Lunar, Attlerockian |
 | Apsides | Apoattle / Periattle |
 | Abbreviation | AR |
+| Apparent Size | 1.91° | 
+| Magnitude | -13.11 |
 | **ORBITAL ELEMENTS** | |
 | Reference Body | Timber Hearth |
 | Semimajor Axis | 18 Rₜₕ |
